@@ -1,83 +1,191 @@
-# 🤖 Live Customer Support Chatbot
+# Nexora AI – Customer Support Reimagined
 
-## 📌 Overview
+## Overview
 
-This project is an AI-based customer support chatbot that can understand user queries and respond automatically.
+Nexora AI is an AI-powered customer support chatbot developed using Java Spring Boot, Python Flask, and Machine Learning.
 
-It uses Machine Learning (NLP) to classify user intent and provides relevant responses in real-time.
+The chatbot can understand user queries, classify user intent using Natural Language Processing (NLP), and provide automated responses in real time.
+
+The project demonstrates the integration of a Machine Learning model with a web application using REST APIs.
 
 ---
 
-## 🚀 Features
+## Features
 
-* AI-based intent classification using TF-IDF + Logistic Regression
+* AI-powered intent classification
 * Real-time chatbot responses
-* Java Spring Boot backend
-* Python Flask ML API
-* REST API integration (Java ↔ Python)
+* Modern Galaxy-themed UI
+* Typing indicator for better user experience
+* Order tracking assistance
+* Refund support
+* Order cancellation support
+* Customer service information
+* Java Spring Boot and Python Flask integration
+* REST API communication
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-* **Backend:** Java (Spring Boot)
-* **ML Model:** Python (Scikit-learn, NLP)
-* **API:** Flask
-* **Testing:** Thunder Client
+### Backend
+
+* Java
+* Spring Boot
+
+### Machine Learning
+
+* Python
+* Scikit-learn
+* TF-IDF Vectorization
+* Logistic Regression
+
+### Frontend
+
+* HTML
+* CSS
+* JavaScript
+
+### API
+
+* Flask REST API
 
 ---
 
-## ⚙️ How to Run
+## Supported Intents
 
-### 1️⃣ Run Python ML API
+| User Query     | Intent            |
+| -------------- | ----------------- |
+| hello          | Greeting          |
+| bye            | Goodbye           |
+| thank you      | Thanks            |
+| track my order | Order Tracking    |
+| refund status  | Refund            |
+| cancel order   | Cancellation      |
+| services       | Customer Services |
+
+---
+
+## Project Architecture
+
+User → Frontend (HTML/CSS/JS)
+
+↓
+
+Spring Boot Backend
+
+↓
+
+Flask REST API
+
+↓
+
+Machine Learning Model
+
+↓
+
+Intent Prediction
+
+↓
+
+Response Returned to User
+
+---
+
+## How to Run
+
+### Step 1: Run the ML Service
 
 ```bash
 cd ml-model
 python app.py
 ```
 
-### 2️⃣ Run Java Backend
+The Flask API will start on:
+
+```text
+http://127.0.0.1:5000
+```
+
+### Step 2: Run Spring Boot Application
 
 ```bash
 cd chatbot
 ./mvnw spring-boot:run
 ```
 
-### 3️⃣ Test API
+The application will start on:
 
-POST request to:
-
-```
-http://localhost:8080/chat
+```text
+http://localhost:8080
 ```
 
-Body:
+### Step 3: Open the Chatbot
 
-```json
-"track my order"
-```
+Open your browser and visit:
 
----
-
-## 📊 Example Output
-
-```json
-{
-  "intent": "tracking",
-  "response": "Track your order in My Orders."
-}
+```text
+http://localhost:8080/index.html
 ```
 
 ---
 
-## 💡 Use Cases
+## Sample Conversation
 
-* E-commerce customer support
-* Automated help desk
-* 24/7 chatbot systems
+User:
+hello
+
+Bot:
+Hello! How can I help you?
+
+User:
+what services do you provide
+
+Bot:
+We provide customer support, order tracking, refunds and order cancellation assistance.
+
+User:
+track my order
+
+Bot:
+Track your order in My Orders section.
+
+User:
+thank you
+
+Bot:
+You're welcome! Happy to help.
 
 ---
 
-## 👨‍💻 Author
+## Learning Outcomes
+
+Through this project I learned:
+
+* Machine Learning model training
+* NLP-based intent classification
+* REST API development
+* Spring Boot backend development
+* Flask API integration
+* Frontend UI design
+* End-to-end AI application development
+
+---
+
+## Future Improvements
+
+* Database integration
+* User authentication
+* Chat history storage
+* OpenAI/Gemini API integration
+* Voice-based interaction
+* Deployment on cloud platforms
+
+---
+
+## Author
 
 Himanshu Singh
+
+B.Tech CSE Student
+
+Passionate about Java Development, Machine Learning, and AI Applications.
